@@ -1,0 +1,5 @@
+ai-learning-lab/
+apps-script-automations/
+.DS_Store
+*.pyc
+__pycache__/

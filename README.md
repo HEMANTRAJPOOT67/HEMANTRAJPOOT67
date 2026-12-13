@@ -20,6 +20,8 @@ I turn operational and marketing data into automated dashboards, real-time alert
 | :--- | :--- | :--- | :--- |
 | **Quick-Commerce Ops Dashboard** | Interactive 5-hub SLA breach monitor, live Rider Pay Card simulator, CSV export & Ops Ticket board. | HTML, JS, Analytics | [Live Demo](https://hemantrajpoot67.github.io/ops-dashboard-demo/) · [Code](https://github.com/HEMANTRAJPOOT67/ops-dashboard-demo) |
 | **BigQuery SQL Analytics Toolkit** | Production-style SQL templates for SLA breaches, Rider CPO `ROLLUP`, retention cohorts & shortpicks. | BigQuery, SQL | [View Repo](https://github.com/HEMANTRAJPOOT67/bigquery-sql-toolkit) |
+| **AI Learning Lab** | Python toolkit for quick-commerce ops analysis and Gemini API experiments in Google Colab. | Python, Pandas, Gemini API | [View Repo](https://github.com/HEMANTRAJPOOT67/ai-learning-lab) |
+| **Apps Script Automations** | Reusable templates for automated Google Sheets reporting, CSV exports, and Slack webhook alerts. | Google Apps Script | [View Repo](https://github.com/HEMANTRAJPOOT67/apps-script-automations) |
 
 ---
 
